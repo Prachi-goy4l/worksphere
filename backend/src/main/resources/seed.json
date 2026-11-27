@@ -1,0 +1,446 @@
+{
+  "projects": [
+    {
+      "id": "1",
+      "projectName": "Project Management System",
+      "description": "Develop a web-based project management system using HTML, CSS and JavaScript.",
+      "startDate": "2026-08-20",
+      "deadline": "2026-09-20",
+      "status": "In Progress"
+    },
+    {
+      "id": "2",
+      "projectName": "Website Development",
+      "description": "Design and develop a responsive company website.",
+      "startDate": "2026-09-01",
+      "deadline": "2026-10-01",
+      "status": "Not Started"
+    },
+    {
+      "id": "3",
+      "projectName": "alpha",
+      "members": "abc",
+      "description": "skdkklx",
+      "startDate": "2026-10-14",
+      "deadline": "2026-10-29",
+      "status": "In Progress"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin User",
+      "email": "admin@example.com",
+      "password": "admin123",
+      "role": "Manager",
+      "projectIds": []
+    },
+    {
+      "id": "2",
+      "name": "Saumya Singla",
+      "email": "saumya.singla26@gmail.com",
+      "password": "Saumya123",
+      "role": "Employee",
+      "projectIds": [
+        "2"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Prachi",
+      "email": "prachi12@gmail.com",
+      "password": "password12",
+      "role": "Employee",
+      "projectIds": [
+        "2"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Prachi Bhardwaj",
+      "email": "prachi@gmail.com",
+      "password": "prachi123",
+      "role": "Employee",
+      "projectIds": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "5",
+      "name": "prachi",
+      "email": "prachii2713@gmail.com",
+      "password": "123456",
+      "role": "Employee",
+      "projectIds": []
+    }
+  ],
+  "teamMembers": [
+    {
+      "id": "1",
+      "name": "Diya Patel",
+      "email": "diya@example.com",
+      "role": "Frontend Developer",
+      "department": "Development",
+      "projectName": "Project Management System",
+      "projectIds": [
+        "1"
+      ],
+      "projectId": "1"
+    },
+    {
+      "id": "2",
+      "name": "Kabir Mehta",
+      "email": "kabir@example.com",
+      "role": "Backend Developer",
+      "department": "Development",
+      "projectName": "Project Management System",
+      "projectIds": [
+        "1"
+      ],
+      "projectId": "1"
+    },
+    {
+      "id": "3",
+      "name": "Prachi",
+      "email": "prachi123@gmail.com",
+      "role": "Data Analyst",
+      "department": "Analysis",
+      "projectName": "Website Development",
+      "projectIds": [
+        "2"
+      ],
+      "userId": "3",
+      "projectId": "2"
+    },
+    {
+      "id": "4",
+      "name": "prachi",
+      "email": "prachii@gmail.com",
+      "role": "developer",
+      "department": "ca",
+      "projectName": "Website Development",
+      "projectIds": [
+        "1",
+        "2"
+      ],
+      "userId": "4",
+      "projectId": "1"
+    },
+    {
+      "id": "5",
+      "name": "Saumya",
+      "email": "saumya123@gmail.com",
+      "role": "Front End Developer",
+      "department": "CA",
+      "projectName": "Website Development",
+      "projectIds": [
+        "2"
+      ],
+      "userId": "2",
+      "projectId": "2"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "1",
+      "taskName": "Set up database schema",
+      "description": "Define the tables and relationships required by the project management system.",
+      "assignedTo": "Diya Patel",
+      "priority": "High",
+      "deadline": "2026-09-08",
+      "status": "To Do",
+      "projectId": "1"
+    },
+    {
+      "id": "2",
+      "taskName": "Review authentication flow",
+      "description": "Test login and signup validation and document any issues.",
+      "assignedTo": "Kabir Mehta",
+      "priority": "Low",
+      "deadline": "2026-09-01",
+      "status": "Completed",
+      "projectId": "1"
+    },
+    {
+      "id": "3",
+      "taskName": "task2",
+      "description": "alsdoiqhendoasncowwnwocieq",
+      "assignedTo": "Diya Patel",
+      "priority": "High",
+      "deadline": "2026-10-30",
+      "status": "To Do",
+      "projectId": "1"
+    },
+    {
+      "id": "4",
+      "taskName": "deployment",
+      "description": "deploy the project on time",
+      "assignedTo": "Prachi",
+      "priority": "High",
+      "deadline": "2026-10-29",
+      "status": "To Do",
+      "projectId": "1",
+      "assignedToUserId": "4"
+    }
+  ],
+  "meetings": [
+    {
+      "id": "1",
+      "title": "Project Management System Review",
+      "projectId": "1",
+      "projectName": "Project Management System",
+      "date": "2026-10-20",
+      "time": "10:00",
+      "duration": 60,
+      "agenda": "Review project progress, database integration, and pending tasks.",
+      "link": "https://meet.google.com/abc-defg-hij",
+      "organizerId": "1",
+      "organizerName": "Admin User",
+      "organizerEmail": "admin@example.com",
+      "attendeeIds": [
+        "4"
+      ],
+      "attendeeEmails": [
+        "prachi@gmail.com"
+      ],
+      "status": "Scheduled",
+      "createdAt": "2026-10-15T09:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "title": "Website Development Planning",
+      "projectId": "2",
+      "projectName": "Website Development",
+      "date": "2026-10-22",
+      "time": "14:00",
+      "duration": 45,
+      "agenda": "Discuss website layout, development tasks, and project deadlines.",
+      "link": "https://meet.google.com/xyz-abcd-efg",
+      "organizerId": "1",
+      "organizerName": "Admin User",
+      "organizerEmail": "admin@example.com",
+      "attendeeIds": [
+        "2",
+        "3"
+      ],
+      "attendeeEmails": [
+        "saumya.singla26@gmail.com",
+        "prachi12@gmail.com"
+      ],
+      "status": "Scheduled",
+      "createdAt": "2026-10-15T09:30:00.000Z"
+    },
+    {
+      "id": "3",
+      "title": "Task Progress Discussion",
+      "projectId": "1",
+      "projectName": "Project Management System",
+      "date": "2026-10-10",
+      "time": "11:00",
+      "duration": 30,
+      "agenda": "Review completed tasks and discuss pending work.",
+      "organizerId": "1",
+      "organizerName": "Admin User",
+      "organizerEmail": "admin@example.com",
+      "attendeeIds": [
+        "4"
+      ],
+      "attendeeEmails": [
+        "prachi@gmail.com"
+      ],
+      "status": "Completed",
+      "createdAt": "2026-10-08T08:00:00.000Z"
+    }
+  ],
+  "meetingRequests": [
+    {
+      "id": "1",
+      "title": "Website Design Discussion",
+      "agenda": "Discuss homepage design and review the proposed color scheme.",
+      "projectId": "2",
+      "projectName": "Website Development",
+      "requesterId": "2",
+      "requesterName": "Saumya Singla",
+      "requesterEmail": "saumya.singla26@gmail.com",
+      "managerId": "1",
+      "managerEmail": "admin@example.com",
+      "preferredDate": "2026-10-24",
+      "preferredTime": "11:00",
+      "status": "approved",
+      "reviewedById": "1",
+      "reviewedAt": "2026-10-15T08:02:18.401Z",
+      "createdAt": "2026-10-15T10:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "title": "Project Task Review",
+      "agenda": "Review the remaining development tasks and discuss blockers.",
+      "projectId": "1",
+      "projectName": "Project Management System",
+      "requesterId": "4",
+      "requesterName": "Prachi Bhardwaj",
+      "requesterEmail": "prachi@gmail.com",
+      "managerId": "1",
+      "managerEmail": "admin@example.com",
+      "preferredDate": "2026-10-25",
+      "preferredTime": "15:00",
+      "status": "pending",
+      "createdAt": "2026-10-15T10:30:00.000Z"
+    },
+    {
+      "id": "3",
+      "title": "Website Progress Update",
+      "agenda": "Share the current progress and confirm the next development milestones.",
+      "projectId": "2",
+      "projectName": "Website Development",
+      "requesterId": "3",
+      "requesterName": "Prachi",
+      "requesterEmail": "prachi12@gmail.com",
+      "managerId": "1",
+      "managerEmail": "admin@example.com",
+      "preferredDate": "2026-10-26",
+      "preferredTime": "12:00",
+      "status": "approved",
+      "createdAt": "2026-10-14T09:00:00.000Z"
+    },
+    {
+      "id": "4",
+      "title": "ljhnoihn",
+      "agenda": "kjhnin",
+      "projectId": "1",
+      "projectName": "Project Management System",
+      "requesterId": "4",
+      "requesterName": "Prachi Bhardwaj",
+      "requesterEmail": "prachi@gmail.com",
+      "managerId": "1",
+      "managerEmail": "admin@example.com",
+      "preferredDate": "2026-10-31",
+      "preferredTime": "07:08",
+      "status": "pending",
+      "createdAt": "2026-10-21T06:03:09.759Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "1",
+      "recipientId": "1",
+      "recipientEmail": "admin@example.com",
+      "title": "New Meeting Request",
+      "message": "Saumya Singla requested a meeting: Website Design Discussion.",
+      "type": "meeting_request",
+      "relatedId": "1",
+      "read": false,
+      "createdAt": "2026-10-15T10:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "recipientId": "1",
+      "recipientEmail": "admin@example.com",
+      "title": "New Meeting Request",
+      "message": "Prachi Bhardwaj requested a meeting: Project Task Review.",
+      "type": "meeting_request",
+      "relatedId": "2",
+      "read": false,
+      "createdAt": "2026-10-15T10:30:00.000Z"
+    },
+    {
+      "id": "3",
+      "recipientId": "2",
+      "recipientEmail": "saumya.singla26@gmail.com",
+      "title": "Meeting Scheduled",
+      "message": "A meeting has been scheduled: Website Development Planning.",
+      "type": "meeting_scheduled",
+      "relatedId": "2",
+      "read": false,
+      "createdAt": "2026-10-15T09:30:00.000Z"
+    },
+    {
+      "id": "4",
+      "recipientId": "4",
+      "recipientEmail": "prachi@gmail.com",
+      "title": "Meeting Completed",
+      "message": "Task Progress Discussion is marked as completed.",
+      "type": "meeting_completed",
+      "relatedId": "3",
+      "read": true,
+      "createdAt": "2026-10-10T12:00:00.000Z"
+    },
+    {
+      "id": "5",
+      "recipientId": "2",
+      "recipientEmail": "saumya.singla26@gmail.com",
+      "title": "Meeting request approved",
+      "message": "Your meeting request \"Website Design Discussion\" was approved.",
+      "type": "meeting_request_update",
+      "relatedId": "1",
+      "read": false,
+      "createdAt": "2026-10-15T08:02:18.421Z"
+    },
+    {
+      "id": "6",
+      "recipientId": "1",
+      "recipientEmail": "admin@example.com",
+      "title": "Meeting request from Prachi Bhardwaj",
+      "message": "Prachi Bhardwaj requested a meeting about \"ljhnoihn\".",
+      "type": "meeting_request",
+      "relatedId": "4",
+      "read": false,
+      "createdAt": "2026-10-21T06:03:09.793Z"
+    }
+  ],
+  "notes": [
+    {
+      "id": "1",
+      "projectId": "1",
+      "projectName": "Project Management System",
+      "title": "Project Requirements",
+      "content": "Develop a web-based project management system using HTML, CSS, JavaScript, and JSON Server. Include authentication, project dashboards, task management, team management, meetings, and notifications.",
+      "category": "Requirements",
+      "isPinned": false,
+      "createdBy": "4",
+      "createdByName": "Prachi Bhardwaj",
+      "createdAt": "2026-10-20T09:00:00.000Z",
+      "updatedAt": "2026-10-20T09:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "projectId": "1",
+      "projectName": "Project Management System",
+      "title": "Database Integration",
+      "content": "Use JSON Server to store projects, tasks, team members, meetings, meeting requests, notifications, and project notes. Every note must be associated with its project using projectId.",
+      "category": "Technical",
+      "isPinned": false,
+      "createdBy": "1",
+      "createdByName": "Admin User",
+      "createdAt": "2026-10-20T10:30:00.000Z",
+      "updatedAt": "2026-10-20T10:30:00.000Z"
+    },
+    {
+      "id": "3",
+      "projectId": "2",
+      "projectName": "Website Development",
+      "title": "Website Design Ideas",
+      "content": "Create a responsive company website. Finalize the homepage layout, navigation, typography, color palette, and mobile-friendly components before development.",
+      "category": "Design",
+      "isPinned": false,
+      "createdBy": "2",
+      "createdByName": "Saumya Singla",
+      "createdAt": "2026-10-20T11:00:00.000Z",
+      "updatedAt": "2026-10-20T11:00:00.000Z"
+    },
+    {
+      "id": "4",
+      "projectId": "2",
+      "projectName": "Website Development",
+      "title": "Development Presentation",
+      "content": "Project presentation and development documents for the Website Development team.",
+      "category": "Documentation",
+      "isPinned": false,
+      "createdBy": "3",
+      "createdByName": "Prachi",
+      "createdAt": "2026-10-20T11:15:00.000Z",
+      "updatedAt": "2026-10-20T11:15:00.000Z"
+    }
+  ]
+}
